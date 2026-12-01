@@ -18,4 +18,4 @@ It writes the one-liner to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.tx
 
 ## The line
 
-> On Solana, sending money across the world costs less than a cent and lands before your text message does.
+> On Solana, your money crosses the world in under a second for less than a cent — and beats your text message there.
